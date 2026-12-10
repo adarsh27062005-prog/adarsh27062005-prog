@@ -166,8 +166,8 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://github-readme-stats-anuraghazra.vercel.app/api?username=adarsh27062005-prog&show_icons=true&theme=synthwave&hide_border=true&title_color=a78bfa&icon_color=a78bfa&text_color=e2e8f0&bg_color=0d1117" alt="GitHub stats" width="49%" />
-<img src="https://github-readme-stats-anuraghazra.vercel.app/api/top-langs/?username=adarsh27062005-prog&layout=compact&theme=synthwave&hide_border=true&title_color=a78bfa&text_color=e2e8f0&bg_color=0d1117" alt="Top languages" width="49%" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adarsh27062005-prog/adarsh27062005-prog/output/stats-dark.svg"><img src="https://raw.githubusercontent.com/adarsh27062005-prog/adarsh27062005-prog/output/stats-light.svg" width="49%" alt="GitHub stats"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/adarsh27062005-prog/adarsh27062005-prog/output/langs-dark.svg"><img src="https://raw.githubusercontent.com/adarsh27062005-prog/adarsh27062005-prog/output/langs-light.svg" width="49%" alt="Most used languages"></picture>
 
 <img src="https://streak-stats.demolab.com/?user=adarsh27062005-prog&theme=synthwave&hide_border=true&background=0D1117&ring=A78BFA&fire=A78BFA&currStreakLabel=A78BFA" alt="Streak stats" width="98%" />
 
