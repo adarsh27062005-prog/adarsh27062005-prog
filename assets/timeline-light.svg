@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-label="Career timeline">
+<style>
+.ln{stroke-dasharray:696;stroke-dashoffset:696;animation:draw 2.4s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.ev{opacity:0;animation:fade .5s ease-out forwards}
+@keyframes fade{to{opacity:1}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-in-out 3s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.9}50%{transform:scale(2.2);opacity:0}}
+.d{font:700 11px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#6d28d9;letter-spacing:1px}
+.a{font:600 12px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+.b{font:400 11px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e}
+.h{font:600 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e;letter-spacing:2px}
+@media (prefers-reduced-motion:reduce){.ln{animation:none;stroke-dashoffset:0}.ev{animation:none;opacity:1}.pulse{animation:none}}
+</style>
+<rect width="840" height="250" rx="12" fill="#ffffff"/>
+<text x="18" y="26" class="h">THE JOURNEY SO FAR</text>
+<line class="ln" x1="72.0" y1="142" x2="768.0" y2="142" stroke="#ddd6fe" stroke-width="3" stroke-linecap="round"/>
+<g class="ev" style="animation-delay:0.20s">
+<line x1="72.0" y1="142" x2="72.0" y2="108" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="72.0" cy="142" r="7" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<circle cx="72.0" cy="142" r="2.5" fill="#6d28d9"/>
+<text x="72.0" y="60" text-anchor="middle" class="d">JUL 2023</text>
+<text x="72.0" y="78" text-anchor="middle" class="a">Joined Amrita</text>
+<text x="72.0" y="93" text-anchor="middle" class="b">Int. MSc Data Science</text>
+</g>
+<g class="ev" style="animation-delay:0.44s">
+<line x1="149.3" y1="142" x2="149.3" y2="176" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="149.3" cy="142" r="7" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<circle cx="149.3" cy="142" r="2.5" fill="#6d28d9"/>
+<text x="149.3" y="194" text-anchor="middle" class="d">JUN 2024</text>
+<text x="149.3" y="212" text-anchor="middle" class="a">Data Science Intern</text>
+<text x="149.3" y="227" text-anchor="middle" class="b">CIT Coimbatore</text>
+</g>
+<g class="ev" style="animation-delay:0.69s">
+<line x1="226.7" y1="142" x2="226.7" y2="108" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="226.7" cy="142" r="7" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<circle cx="226.7" cy="142" r="2.5" fill="#6d28d9"/>
+<text x="226.7" y="60" text-anchor="middle" class="d">APR 2026</text>
+<text x="226.7" y="78" text-anchor="middle" class="a">IIC Student Council</text>
+<text x="226.7" y="93" text-anchor="middle" class="b">R&amp;D Cell member</text>
+</g>
+<g class="ev" style="animation-delay:0.93s">
+<line x1="304.0" y1="142" x2="304.0" y2="176" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="304.0" cy="142" r="7" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<circle cx="304.0" cy="142" r="2.5" fill="#6d28d9"/>
+<text x="304.0" y="194" text-anchor="middle" class="d">MAY 2026</text>
+<text x="304.0" y="212" text-anchor="middle" class="a">Data Analyst Intern</text>
+<text x="304.0" y="227" text-anchor="middle" class="b">Connected Value Health</text>
+</g>
+<g class="ev" style="animation-delay:1.18s">
+<line x1="381.3" y1="142" x2="381.3" y2="108" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="381.3" cy="142" r="7" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<circle cx="381.3" cy="142" r="2.5" fill="#6d28d9"/>
+<text x="381.3" y="60" text-anchor="middle" class="d">JUL 2026</text>
+<text x="381.3" y="78" text-anchor="middle" class="a">DeepMind Hackathon</text>
+<text x="381.3" y="93" text-anchor="middle" class="b">Top 250 of 4,000</text>
+</g>
+<g class="ev" style="animation-delay:1.42s">
+<line x1="458.7" y1="142" x2="458.7" y2="176" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="458.7" cy="142" r="7" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<circle cx="458.7" cy="142" r="2.5" fill="#6d28d9"/>
+<text x="458.7" y="194" text-anchor="middle" class="d">JUL 2026</text>
+<text x="458.7" y="212" text-anchor="middle" class="a">NitroStack Hackathon</text>
+<text x="458.7" y="227" text-anchor="middle" class="b">2nd Runner-Up</text>
+</g>
+<g class="ev" style="animation-delay:1.67s">
+<line x1="536.0" y1="142" x2="536.0" y2="108" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="536.0" cy="142" r="7" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<circle cx="536.0" cy="142" r="2.5" fill="#6d28d9"/>
+<text x="536.0" y="60" text-anchor="middle" class="d">SEP 2026</text>
+<text x="536.0" y="78" text-anchor="middle" class="a">SIH + CodeCortex</text>
+<text x="536.0" y="93" text-anchor="middle" class="b">3 AI systems shipped</text>
+</g>
+<g class="ev" style="animation-delay:1.91s">
+<line x1="613.3" y1="142" x2="613.3" y2="176" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="613.3" cy="142" r="7" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<circle cx="613.3" cy="142" r="2.5" fill="#6d28d9"/>
+<text x="613.3" y="194" text-anchor="middle" class="d">OCT 2026</text>
+<text x="613.3" y="212" text-anchor="middle" class="a">Genesis'26 Ideathon</text>
+<text x="613.3" y="227" text-anchor="middle" class="b">Coordinated 140+ teams</text>
+</g>
+<g class="ev" style="animation-delay:2.16s">
+<line x1="690.7" y1="142" x2="690.7" y2="108" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle cx="690.7" cy="142" r="7" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<circle cx="690.7" cy="142" r="2.5" fill="#6d28d9"/>
+<text x="690.7" y="60" text-anchor="middle" class="d">NOV 2026</text>
+<text x="690.7" y="78" text-anchor="middle" class="a">Innovation Ambassador</text>
+<text x="690.7" y="93" text-anchor="middle" class="b">Innovation Mela · Nasscom</text>
+</g>
+<g class="ev" style="animation-delay:2.40s">
+<line x1="768.0" y1="142" x2="768.0" y2="176" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="3 3"/>
+<circle class="pulse" cx="768.0" cy="142" r="7" fill="#7c3aed"/>
+<circle cx="768.0" cy="142" r="7" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+<circle cx="768.0" cy="142" r="2.5" fill="#7c3aed"/>
+<text x="768.0" y="194" text-anchor="middle" class="d">2028</text>
+<text x="768.0" y="212" text-anchor="middle" class="a">Graduating</text>
+<text x="768.0" y="227" text-anchor="middle" class="b">Open to AI / DS roles</text>
+</g>
+</svg>

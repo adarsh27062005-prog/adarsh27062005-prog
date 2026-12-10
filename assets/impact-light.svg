@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="284" viewBox="0 0 840 284" role="img" aria-label="Impact in numbers">
+<style>
+.t{opacity:0;animation:up .6s ease-out forwards}
+@keyframes up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.n{font:700 30px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#6d28d9}
+.l{font:600 14px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+.s{font:400 12px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e}
+.h{font:600 13px -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#59636e;letter-spacing:2px}
+@media (prefers-reduced-motion:reduce){.t{animation:none;opacity:1}}
+</style>
+<rect width="840" height="284" rx="12" fill="#ffffff"/>
+<text x="18" y="26" class="h">IMPACT IN NUMBERS</text>
+<g class="t" style="animation-delay:0.00s"><rect x="18" y="40" width="264" height="108" rx="10" fill="#f6f8fa" stroke="#d0d7de"/><rect x="18" y="58" width="3" height="72" rx="1.5" fill="#7c3aed"/><text x="38" y="82" class="n">93.1%</text><text x="38" y="108" class="l">Referable DR sensitivity</text><text x="38" y="128" class="s">RetinoXAI · QWK 0.89</text></g>
+<g class="t" style="animation-delay:0.12s"><rect x="294" y="40" width="264" height="108" rx="10" fill="#f6f8fa" stroke="#d0d7de"/><rect x="294" y="58" width="3" height="72" rx="1.5" fill="#7c3aed"/><text x="314" y="82" class="n">97.8%</text><text x="314" y="108" class="l">Fire-source classification</text><text x="314" y="128" class="s">IFDCS · 45 of 46 real incidents</text></g>
+<g class="t" style="animation-delay:0.24s"><rect x="570" y="40" width="264" height="108" rx="10" fill="#f6f8fa" stroke="#d0d7de"/><rect x="570" y="58" width="3" height="72" rx="1.5" fill="#7c3aed"/><text x="590" y="82" class="n">80%</text><text x="590" y="108" class="l">Less manual QA effort</text><text x="590" y="128" class="s">Anomaly Intelligence · client project</text></g>
+<g class="t" style="animation-delay:0.36s"><rect x="18" y="160" width="264" height="108" rx="10" fill="#f6f8fa" stroke="#d0d7de"/><rect x="18" y="178" width="3" height="72" rx="1.5" fill="#7c3aed"/><text x="38" y="202" class="n">Top 250</text><text x="38" y="228" class="l">of 4,000 applications</text><text x="38" y="248" class="s">Google DeepMind Hackathon</text></g>
+<g class="t" style="animation-delay:0.48s"><rect x="294" y="160" width="264" height="108" rx="10" fill="#f6f8fa" stroke="#d0d7de"/><rect x="294" y="178" width="3" height="72" rx="1.5" fill="#7c3aed"/><text x="314" y="202" class="n">2nd RU</text><text x="314" y="228" class="l">out of 220+ teams</text><text x="314" y="248" class="s">NitroStack × Amrita Hackathon</text></g>
+<g class="t" style="animation-delay:0.60s"><rect x="570" y="160" width="264" height="108" rx="10" fill="#f6f8fa" stroke="#d0d7de"/><rect x="570" y="178" width="3" height="72" rx="1.5" fill="#7c3aed"/><text x="590" y="202" class="n">140+</text><text x="590" y="228" class="l">teams at a 24-hr Ideathon</text><text x="590" y="248" class="s">Genesis'26 · coordinator</text></g>
+</svg>
