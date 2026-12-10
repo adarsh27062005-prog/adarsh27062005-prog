@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,100:7c3aed&height=200&section=header&text=ADARSH%20S&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Science%20%26%20AI%20Engineering&descAlignY=58&descSize=18" width="100%" alt="Adarsh S" />
+<img src="assets/header.svg" width="100%" alt="Adarsh S — Data Science &amp; AI Engineering" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&lines=Integrated+MSc+Data+Science+%40+Amrita+Vishwa+Vidyapeetham;Agentic+AI+%C2%B7+RAG+%C2%B7+Explainable+ML+%C2%B7+Full-Stack+Analytics;RetinoXAI%3A+93.1%25+referable+DR+sensitivity+(QWK+0.89);2nd+Runner-Up+%C2%B7+NitroStack+%C3%97+Amrita+Hackathon;Top+250+of+4%2C000+%C2%B7+Google+DeepMind+Hackathon" alt="Typing intro" />
 
@@ -195,6 +195,6 @@ flowchart LR
 
 <a href="mailto:adarsh27062005@gmail.com"><img src="https://img.shields.io/badge/Let's_talk-adarsh27062005%40gmail.com-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4c1d95,100:7c3aed&height=110&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7c3aed&height=110&section=footer" width="100%" alt="" />
 
 </div>

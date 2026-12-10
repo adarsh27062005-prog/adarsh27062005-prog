@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="190" viewBox="0 0 840 190" role="img" aria-label="Adarsh S, Data Science and AI Engineering">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#4c1d95"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+<style>
+.w{animation:wave 8s ease-in-out infinite alternate}
+@keyframes wave{to{transform:translateX(-60px)}}
+.t{opacity:0;animation:f 1s ease-out .2s forwards}.s{opacity:0;animation:f 1s ease-out .7s forwards}
+@keyframes f{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.w,.t,.s{animation:none;opacity:1}}
+</style>
+<rect width="840" height="190" rx="14" fill="url(#g)"/>
+<path class="w" d="M0 150 C120 120 240 180 360 150 S600 120 720 150 S900 170 960 150 V190 H0Z" fill="#ffffff" fill-opacity=".10"/>
+<path class="w" style="animation-duration:11s" d="M0 165 C140 140 280 190 420 165 S700 140 840 165 S960 180 1000 165 V190 H0Z" fill="#ffffff" fill-opacity=".08"/>
+<text class="t" x="420" y="88" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="50" font-weight="800" fill="#fff" letter-spacing="4">ADARSH S</text>
+<text class="s" x="420" y="124" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="500" fill="#ede9fe" letter-spacing="1">Data Science &amp; AI Engineering · LLMs · RAG · Explainable ML</text>
+</svg>
